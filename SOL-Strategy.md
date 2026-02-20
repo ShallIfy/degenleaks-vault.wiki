@@ -5,6 +5,7 @@
 - **Status:** ACTIVE (> 700)
 - **DCA:** $1.5/day
 - **Budget:** $500
+- **End Date:** Jan 3, 2027 (334 days)
 
 ## Ratio Zones
 
@@ -24,10 +25,14 @@
 | Lowest ratio (SOL expensive) | 237 (Nov 2021) |
 | Highest ratio (SOL cheap) | 1,882 (Jun 2023) |
 | Median (P50) | 599 |
+| P75 | 799 |
+| P90 | 1,282 |
 | Buy zone threshold | > 700 |
 | Take profit threshold | < 400 |
 | Longest buy streak | 367 days (Nov 2022 — Nov 2023) |
 | Estimated duration | 8-12 months |
+
+Current ratio 814 is above P75 — SOL is historically cheap vs BTC.
 
 ## Cycle History
 
@@ -51,6 +56,11 @@
 | Oct 2026 | ~1,399 | Zone 3 |
 | Nov 2026 | ~1,500 | Zone 4 (near peak) |
 
+### Why the peak may be lower this cycle
+- This cycle's bottom: 536 (vs 267 previously) — higher bottom
+- Previous cycle was boosted by FTX collapse (+66% in one month)
+- Without an extreme catalyst, a realistic peak is 1,200-1,500
+
 ## SOL Price at Each Ratio
 
 | BTC/SOL Ratio | BTC $60K | BTC $80K | BTC $100K |
@@ -65,15 +75,17 @@
 
 | Month | Days | Amount | Cumulative |
 |-------|------|--------|------------|
-| Feb 2026 | 28 | $42 | $42 |
-| Mar 2026 | 31 | $46.5 | $88.5 |
-| Apr 2026 | 30 | $45 | $133.5 |
-| May 2026 | 31 | $46.5 | $180 |
-| Jun 2026 | 30 | $45 | $225 |
-| Jul 2026 | 31 | $46.5 | $271.5 |
-| Aug 2026 | 31 | $46.5 | $318 |
-| Sep 2026 | 30 | $45 | $363 |
-| Oct 2026 | 31 | $46.5 | $409.5 |
-| Nov 2026 | 30 | $45 | $454.5 |
-| Dec 2026 | 31 | $46.5 | $501 |
-| Jan 2027 | 31 | $46.5 | $547.5 |
+| Feb 2026 | 25 | $37.50 | $37.50 |
+| Mar 2026 | 31 | $46.50 | $84.00 |
+| Apr 2026 | 30 | $45.00 | $129.00 |
+| May 2026 | 31 | $46.50 | $175.50 |
+| Jun 2026 | 30 | $45.00 | $220.50 |
+| Jul 2026 | 31 | $46.50 | $267.00 |
+| Aug 2026 | 31 | $46.50 | $313.50 |
+| Sep 2026 | 30 | $45.00 | $358.50 |
+| Oct 2026 | 31 | $46.50 | $405.00 |
+| Nov 2026 | 30 | $45.00 | $450.00 |
+| Dec 2026 | 31 | $46.50 | $496.50 |
+| Jan 2027 | 2 | $3.00 | **$499.50** |
+
+**Note:** Feb starts from the 4th (25 buying days). Jan 2027 ends on the 3rd (2 buying days).

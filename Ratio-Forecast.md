@@ -1,6 +1,6 @@
 # Ratio Forecast
 
-Projections based on historical data since 2022.
+Projections based on historical data.
 
 ## BTC/Gold Ratio
 
@@ -8,19 +8,21 @@ Projections based on historical data since 2022.
 |--------|-------|
 | Current | 13.44 |
 | Buy zone | < 15 |
-| Estimated cycle peak | retest 10-11 |
-| Historical low | 8.3 |
+| Historical low | 8.3 (Jan 2017) |
+| Historical high | 37.3 (Dec 2024) |
 | Take profit | > 20 |
 
 ### Percentile Distribution (since 2022)
 
 | Percentile | Ratio |
 |------------|-------|
-| P10 | 10.8 |
-| P25 | 13.2 |
-| P50 (median) | 17.5 |
-| P75 | 25.4 |
-| P90 | 32.5 |
+| P10 | 11.80 |
+| P25 | 13.94 |
+| P50 (median) | 21.32 |
+| P75 | 28.35 |
+| P90 | 33.05 |
+
+Current ratio 13.44 is below P25 — BTC is historically cheap vs Gold.
 
 ---
 
@@ -34,7 +36,7 @@ Projections based on historical data since 2022.
 | Estimated cycle peak | 1,200-1,500 |
 | Take profit | < 400 |
 
-### Percentile Distribution (since 2022)
+### Percentile Distribution
 
 | Percentile | Ratio |
 |------------|-------|
@@ -43,6 +45,8 @@ Projections based on historical data since 2022.
 | P50 (median) | 599 |
 | P75 | 799 |
 | P90 | 1,282 |
+
+Current ratio 814 is above P75 — SOL is historically cheap vs BTC.
 
 ### Why the peak may be lower this cycle
 - This cycle's bottom: 536 (vs 267 previously) — higher bottom
@@ -61,7 +65,7 @@ Projections based on historical data since 2022.
 | Estimated cycle peak | 50-60 |
 | Take profit | < 18 |
 
-### Percentile Distribution (since 2022)
+### Percentile Distribution
 
 | Percentile | Ratio |
 |------------|-------|
@@ -71,9 +75,11 @@ Projections based on historical data since 2022.
 | P75 | 27.7 |
 | P90 | 35.8 |
 
+Current ratio 34.7 is near P90 — ETH is historically cheap vs BTC.
+
 ### ETH Notes
-- ETH has a unique pattern: recovered briefly (23.7 in Aug 2025) then weakened again
-- Currently in second weakness phase — could retest peak of 55 or even exceed 60
+- ETH recovered briefly to 23.7 in Aug 2025, then weakened again
+- Currently in second weakness phase — could retest peak of 55 or exceed 60
 - ETH cycles are slower but more predictable than SOL
 
 ---

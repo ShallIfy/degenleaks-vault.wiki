@@ -37,7 +37,7 @@ Ratio drops = SOL expensive vs BTC = time to sell SOL.
 
 | Phase | Period | Description |
 |-------|--------|-------------|
-| Buy | Feb 2026 — Feb 2027 | DCA active |
+| Buy | Feb 4, 2026 — Jan 3, 2027 | DCA active |
 | Hold | 2027 | Wait for ratios to reverse |
 | Sell | 2027-2028 | Sell gradually at targets |
 

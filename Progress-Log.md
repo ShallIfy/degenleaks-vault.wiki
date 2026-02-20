@@ -1,17 +1,17 @@
 # Progress Log
 
-## Feb 2026 (Day 1 to 16)
+## Feb 2026 (Day 1 to 17)
 
 **Last updated:** February 20, 2026
 
 | Asset | Spent | Remaining | Ratio | Status |
 |-------|-------|-----------|-------|--------|
-| BTC | $448 | $8,052 | 13.44 | ACTIVE |
-| ETH | $80 | $920 | 34.7 | ACTIVE |
-| SOL | $24 | $476 | 814 | ACTIVE |
-| **Total** | **$552** | **$9,448** | | |
+| BTC | $476 | $8,024 | 13.44 | ACTIVE |
+| ETH | $85 | $915 | 34.7 | ACTIVE |
+| SOL | $25.50 | $474.50 | 814 | ACTIVE |
+| **Total** | **$586.50** | **$9,413.50** | | |
 
-**Progress:** 5.5% of $10,000
+**Progress:** 5.9% of $10,000
 
 ### Notes
 - All 3 assets entered buy zone simultaneously in early Feb 2026

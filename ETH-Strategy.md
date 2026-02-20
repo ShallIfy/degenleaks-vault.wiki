@@ -5,6 +5,7 @@
 - **Status:** ACTIVE (> 30)
 - **DCA:** $5/day
 - **Budget:** $1,000
+- **End Date:** Aug 22, 2026 (200 days)
 
 ## Ratio Zones
 
@@ -24,10 +25,13 @@
 | Lowest ratio (ETH expensive) | 11.8 (Sep 2022) |
 | Highest ratio (ETH cheap) | 55.4 (Apr 2025) |
 | Median (P50) | 18.5 |
+| P90 | 35.8 |
 | Buy zone threshold | > 30 |
 | Take profit threshold | < 18 |
 | Longest buy streak | 204 days (Jan — Aug 2025) |
 | Estimated duration | 5-7 months |
+
+Current ratio 34.7 is near P90 — ETH is historically cheap vs BTC.
 
 ## Cycle History
 
@@ -51,10 +55,12 @@
 
 | Month | Days | Amount | Cumulative |
 |-------|------|--------|------------|
-| Feb 2026 | 28 | $140 | $140 |
-| Mar 2026 | 31 | $155 | $295 |
-| Apr 2026 | 30 | $150 | $445 |
-| May 2026 | 31 | $155 | $600 |
-| Jun 2026 | 30 | $150 | $750 |
-| Jul 2026 | 31 | $155 | $905 |
-| Aug 2026 | 31 | $155 | $1,060 |
+| Feb 2026 | 25 | $125 | $125 |
+| Mar 2026 | 31 | $155 | $280 |
+| Apr 2026 | 30 | $150 | $430 |
+| May 2026 | 31 | $155 | $585 |
+| Jun 2026 | 30 | $150 | $735 |
+| Jul 2026 | 31 | $155 | $890 |
+| Aug 2026 | 22 | $110 | **$1,000** |
+
+**Note:** Feb starts from the 4th (25 buying days). Aug ends on the 22nd (22 buying days).
