@@ -1,49 +1,49 @@
 # DCA Plan $10,000
 
-**Start Date:** 4 Februari 2026
-**End Date:** 4 Februari 2027
-**Daily Spend:** $34.5/hari (~$1,035/bulan)
+**Start Date:** February 4, 2026
+**End Date:** February 4, 2027
+**Daily Spend:** $34.5/day (~$1,035/month)
 
 ## Budget Allocation
 
-| Asset | Alokasi | Budget | Per Hari | Durasi | Kondisi Aktif | Selesai |
-|-------|---------|--------|----------|--------|---------------|---------|
-| BTC | 85% | $8,500 | $28 | 10 bulan | BTC/Gold < 15 | 4 Des 2026 |
-| ETH | 10% | $1,000 | $5 | 7 bulan | BTC/ETH > 30 | 4 Sep 2026 |
-| SOL | 5% | $500 | $1.5 | 12 bulan | BTC/SOL > 700 | 4 Feb 2027 |
+| Asset | Allocation | Budget | Per Day | Duration | Active Condition | End Date |
+|-------|-----------|--------|---------|----------|-----------------|----------|
+| BTC | 85% | $8,500 | $28 | 10 months | BTC/Gold < 15 | Dec 4, 2026 |
+| ETH | 10% | $1,000 | $5 | 7 months | BTC/ETH > 30 | Sep 4, 2026 |
+| SOL | 5% | $500 | $1.5 | 12 months | BTC/SOL > 700 | Feb 4, 2027 |
 | **TOTAL** | **100%** | **$10,000** | **$34.5** | | | |
 
 ## Rules
 
-### Kapan Beli
-- **BTC:** Beli tiap hari selama BTC/Gold ratio **di bawah 15**
-- **ETH:** Beli tiap hari selama BTC/ETH ratio **di atas 30**
-- **SOL:** Beli tiap hari selama BTC/SOL ratio **di atas 700**
+### When to Buy
+- **BTC:** Buy daily while BTC/Gold ratio is **below 15**
+- **ETH:** Buy daily while BTC/ETH ratio is **above 30**
+- **SOL:** Buy daily while BTC/SOL ratio is **above 700**
 
-### Kapan Stop
-- **BTC:** Stop kalau BTC/Gold > 15 (BTC sudah mahal vs Gold)
-- **ETH:** Stop kalau BTC/ETH < 30 (ETH sudah mahal vs BTC)
-- **SOL:** Stop kalau BTC/SOL < 700 (SOL sudah mahal vs BTC)
+### When to Stop
+- **BTC:** Stop if BTC/Gold > 15 (BTC is expensive vs Gold)
+- **ETH:** Stop if BTC/ETH < 30 (ETH is expensive vs BTC)
+- **SOL:** Stop if BTC/SOL < 700 (SOL is expensive vs BTC)
 
-### Kapan Jual
-Lihat [[Take Profit]] untuk detail exit strategy.
+### When to Sell
+See [[Take Profit]] for exit strategy details.
 
 ## Timeline
 
 ```
-Feb 2026 ─── MULAI (semua aktif)       $34.5/hari
+Feb 2026 ─── START (all active)        $34.5/day
     │
-Sep 2026 ─── ETH selesai              $29.5/hari
+Sep 2026 ─── ETH complete             $29.5/day
     │
-Dec 2026 ─── BTC selesai              $1.5/hari
+Dec 2026 ─── BTC complete             $1.5/day
     │
-Feb 2027 ─── SOL selesai              DONE
+Feb 2027 ─── SOL complete             DONE
     │
 2027 ─────── TAKE PROFIT PHASE
 ```
 
-## Logika Ratio
+## Ratio Logic
 
-**BTC/Gold:** Rasio rendah = BTC murah vs Gold = **beli BTC**
-**BTC/SOL:** Rasio tinggi = SOL murah vs BTC = **beli SOL**
-**BTC/ETH:** Rasio tinggi = ETH murah vs BTC = **beli ETH**
+**BTC/Gold:** Low ratio = BTC cheap vs Gold = **buy BTC**
+**BTC/SOL:** High ratio = SOL cheap vs BTC = **buy SOL**
+**BTC/ETH:** High ratio = ETH cheap vs BTC = **buy ETH**

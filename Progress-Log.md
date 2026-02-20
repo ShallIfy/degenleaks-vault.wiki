@@ -1,38 +1,38 @@
 # Progress Log
 
-## Feb 2026 (Hari ke-1 s/d 16)
+## Feb 2026 (Day 1 to 16)
 
-**Tanggal update:** 20 Februari 2026
+**Last updated:** February 20, 2026
 
-| Asset | Spent | Sisa Budget | Rasio | Status |
-|-------|-------|-------------|-------|--------|
-| BTC | $448 | $8,052 | 13.44 | AKTIF |
-| ETH | $80 | $920 | 34.7 | AKTIF |
-| SOL | $24 | $476 | 814 | AKTIF |
+| Asset | Spent | Remaining | Ratio | Status |
+|-------|-------|-----------|-------|--------|
+| BTC | $448 | $8,052 | 13.44 | ACTIVE |
+| ETH | $80 | $920 | 34.7 | ACTIVE |
+| SOL | $24 | $476 | 814 | ACTIVE |
 | **Total** | **$552** | **$9,448** | | |
 
-**Progress:** 5.5% dari $10,000
+**Progress:** 5.5% of $10,000
 
-### Catatan
-- Semua 3 asset masuk buy zone bersamaan sejak awal Feb 2026
-- BTC/Gold turun dari ~15 ke 13.44 (BTC melemah vs Gold)
-- BTC/SOL naik ke 814 (SOL melemah vs BTC)
-- BTC/ETH naik ke 34.7 (ETH melemah vs BTC)
+### Notes
+- All 3 assets entered buy zone simultaneously in early Feb 2026
+- BTC/Gold dropped from ~15 to 13.44 (BTC weakening vs Gold)
+- BTC/SOL rose to 814 (SOL weakening vs BTC)
+- BTC/ETH rose to 34.7 (ETH weakening vs BTC)
 
 ---
 
-## Template Update Bulanan
+## Monthly Update Template
 
 ```
-## [Bulan] 2026
+## [Month] 2026
 
-| Asset | Spent Bulan Ini | Total Spent | Sisa Budget | Rasio | Status |
-|-------|----------------|-------------|-------------|-------|--------|
+| Asset | Spent This Month | Total Spent | Remaining | Ratio | Status |
+|-------|-----------------|-------------|-----------|-------|--------|
 | BTC | $ | $ | $ | | |
 | ETH | $ | $ | $ | | |
 | SOL | $ | $ | $ | | |
 | Total | $ | $ | $ | | |
 
-### Catatan
+### Notes
 -
 ```

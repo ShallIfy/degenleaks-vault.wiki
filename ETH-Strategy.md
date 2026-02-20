@@ -1,45 +1,45 @@
 # ETH Strategy — BTC/ETH Ratio
 
 ## Current Status
-- **Ratio:** 34.7 (per 20 Feb 2026)
-- **Status:** AKTIF (> 30)
-- **DCA:** $5/hari
+- **Ratio:** 34.7 (as of Feb 20, 2026)
+- **Status:** ACTIVE (> 30)
+- **DCA:** $5/day
 - **Budget:** $1,000
 
 ## Ratio Zones
 
-| Zone | Rasio | Keterangan |
-|------|-------|------------|
-| Zone 4 — Max | > 53 | Near peak — ETH paling murah |
-| Zone 3 — Heavy | 45 - 53 | Sangat murah |
-| Zone 2 — Medium | 37 - 45 | Cukup murah |
-| Zone 1 — Light | 30 - 37 | Mulai murah ← SEKARANG |
-| STOP | < 30 | ETH mahal — berhenti beli |
-| TAKE PROFIT | < 18 | ETH sangat mahal — jual |
+| Zone | Ratio | Description |
+|------|-------|-------------|
+| Zone 4 — Max | > 53 | Near peak — ETH cheapest |
+| Zone 3 — Heavy | 45 - 53 | Very cheap |
+| Zone 2 — Medium | 37 - 45 | Fairly cheap |
+| Zone 1 — Light | 30 - 37 | Getting cheap ← NOW |
+| STOP | < 30 | ETH expensive — stop buying |
+| TAKE PROFIT | < 18 | ETH very expensive — sell |
 
 ## Historical Data
 
 | Metric | Value |
 |--------|-------|
-| Lowest ratio (ETH mahal) | 11.8 (Sep 2022) |
-| Highest ratio (ETH murah) | 55.4 (Apr 2025) |
+| Lowest ratio (ETH expensive) | 11.8 (Sep 2022) |
+| Highest ratio (ETH cheap) | 55.4 (Apr 2025) |
 | Median (P50) | 18.5 |
 | Buy zone threshold | > 30 |
 | Take profit threshold | < 18 |
-| Longest buy streak | 204 hari (Jan — Aug 2025) |
-| Estimated duration | 5-7 bulan |
+| Longest buy streak | 204 days (Jan — Aug 2025) |
+| Estimated duration | 5-7 months |
 
 ## Cycle History
 
-| Cycle | Periode | Durasi | Dari | Ke |
-|-------|---------|--------|------|----|
-| Bottom → Peak | Sep 2022 → Apr 2025 | 956 hari | 11.8 | 55.4 |
-| Peak → Recovery | Apr 2025 → Aug 2025 | 122 hari | 55.4 | 23.7 |
-| Recovery → Now | Aug 2025 → Feb 2026 | 187 hari | 23.7 | 34.7 |
+| Cycle | Period | Duration | From | To |
+|-------|--------|----------|------|----|
+| Bottom → Peak | Sep 2022 → Apr 2025 | 956 days | 11.8 | 55.4 |
+| Peak → Recovery | Apr 2025 → Aug 2025 | 122 days | 55.4 | 23.7 |
+| Recovery → Now | Aug 2025 → Feb 2026 | 187 days | 23.7 | 34.7 |
 
-## Harga ETH di Tiap Rasio
+## ETH Price at Each Ratio
 
-| Rasio BTC/ETH | BTC $60K | BTC $80K | BTC $100K |
+| BTC/ETH Ratio | BTC $60K | BTC $80K | BTC $100K |
 |---------------|----------|----------|-----------|
 | 35 (Zone 1) | $1,714 | $2,286 | $2,857 |
 | 40 (Zone 2) | $1,500 | $2,000 | $2,500 |
@@ -49,8 +49,8 @@
 
 ## DCA Detail
 
-| Bulan | Hari | Amount | Kumulatif |
-|-------|------|--------|-----------|
+| Month | Days | Amount | Cumulative |
+|-------|------|--------|------------|
 | Feb 2026 | 28 | $140 | $140 |
 | Mar 2026 | 31 | $155 | $295 |
 | Apr 2026 | 30 | $150 | $445 |
